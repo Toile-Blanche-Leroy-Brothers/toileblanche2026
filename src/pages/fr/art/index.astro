@@ -37,7 +37,7 @@ import { gallerySrcset, heroSrcset } from '../../../utils/images';
       </div>
       <div class="art-hero-content">
         <p class="art-hero-eyebrow">L'ART</p>
-        <h1>En 2026, Toile Blanche a été déclarée œuvre des frères Leroy. Toile Blanche continue de fonctionner normalement.</h1>
+        <h1>Le 30 avril 2026, Leroy Brothers a désigné Toile Blanche comme ready-made institutionnel : l'hôtel tout entier est devenu une œuvre. Toile Blanche continue de fonctionner normalement.</h1>
       </div>
     </section>
 
@@ -64,7 +64,8 @@ import { gallerySrcset, heroSrcset } from '../../../utils/images';
           <div class="art-ecosystem-block">
             <h3>Leroy Brothers</h3>
             <p>Le collectif derrière la vision. Nicolas, Gilles et Gregory travaillent ensemble depuis 1997, entre art post-internet, peinture, installation et nouveaux médias. Toile Blanche est l'expression la plus aboutie de cette pratique.</p>
-            <a href="https://leroybrothers.com" target="_blank" rel="noopener noreferrer">Le site de l'artiste &rarr;</a>
+            <a href="https://www.leroybrothers.com/fr/project/toile-blanche/?utm_source=toileblanche&utm_medium=art-page" target="_blank" rel="noopener noreferrer">Le site de l'artiste &rarr;</a>
+            <a href="https://www.leroybrothers.com/fr/generative-institution/?utm_source=toileblanche&utm_medium=art-page" target="_blank" rel="noopener noreferrer">Generative Institution, dès le 15 décembre &rarr;</a>
           </div>
 
           <div class="art-ecosystem-block">
@@ -236,6 +237,7 @@ import { gallerySrcset, heroSrcset } from '../../../utils/images';
     margin-bottom: 20px;
   }
   .art-ecosystem-block a {
+    display: table;
     font-family: 'Didact Gothic', sans-serif;
     font-size: 11px;
     letter-spacing: 0.16em;
@@ -245,6 +247,9 @@ import { gallerySrcset, heroSrcset } from '../../../utils/images';
     border-bottom: 1px solid #9e5c4a;
     padding-bottom: 2px;
     transition: opacity 0.2s;
+  }
+  .art-ecosystem-block a + a {
+    margin-top: 14px;
   }
   .art-ecosystem-block a:hover {
     opacity: 0.7;

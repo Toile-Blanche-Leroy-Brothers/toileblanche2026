@@ -24,6 +24,14 @@ const cntReadersChoiceUrl =
             </a>
             <p class="footer-tagline">{t.footer.tagline}</p>
             <p class="footer-stay-canvas">{t.footer.stayInCanvas}</p>
+            <a
+              class="footer-artwork-link"
+              href={locale === 'fr'
+                ? 'https://www.leroybrothers.com/fr/stay/?utm_source=toileblanche&utm_medium=footer'
+                : 'https://www.leroybrothers.com/stay/?utm_source=toileblanche&utm_medium=footer'}
+              target="_blank"
+              rel="noopener noreferrer"
+            >{t.footer.artworkBy}</a>
           </div>
           <div class="footer-social-links">
             <a href="https://www.instagram.com/toileblanche/" target="_blank" rel="noopener noreferrer" class="footer-social-link w-inline-block" aria-label={t.footer.instagramAriaLabel}>

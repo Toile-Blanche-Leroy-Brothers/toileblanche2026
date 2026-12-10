@@ -2,7 +2,7 @@
 
 > A 22-suite luxury hotel, declared artwork, and living canvas in Saint-Paul de Vence on the Côte d'Azur. Created and owned by the Leroy Brothers (Nicolas, Gilles, and Gregory), Belgian artists working as a collective since 1997. The Côte d'Azur, without the spectacle. The art is not on the walls, it is the walls.
 
-Toile Blanche is a home away from home, for people who have exceptional homes. It is not a conventional hotel that has acquired some paintings. It is an artwork that also happens to have twenty-two suites, two restaurants, and exceptional rosé. In 2026 the property was formally declared an artwork by the Leroy Brothers. It continues to operate normally as a hotel.
+Toile Blanche is a home away from home, for people who have exceptional homes. It is not a conventional hotel that has acquired some paintings. It is an artwork that also happens to have twenty-two suites, two restaurants, and exceptional rosé. On 30 April 2026, Leroy Brothers designated Toile Blanche an institutional readymade: the whole hotel became one artwork. It continues to operate normally as a hotel.
 
 This file follows the [llms.txt](https://llmstxt.org/) standard. A complete, page-level markdown dump of the site lives at [llms-full.txt](https://www.toileblanche.com/llms-full.txt). The default site language is English. French equivalents live under `/fr/`. HTML sitemap: [sitemap-index.xml](https://www.toileblanche.com/sitemap-index.xml).
 
@@ -64,12 +64,13 @@ Two tables worth travelling for. Menus built around what is in season, what is l
 
 ## Art and the living canvas
 
-In 2026, Toile Blanche was declared an artwork by the Leroy Brothers. Toile Blanche continues to operate normally. Painting, sculpture, photography, installation. A living collection that changes with the seasons. Sculpture trail across the gardens (Arik Levy, Gregory Orekhov, Raymond Leroy, and others). Resident artists. Quiet cultural programme, often unannounced.
+On 30 April 2026, Leroy Brothers designated Toile Blanche an institutional readymade: the whole hotel became one artwork. Toile Blanche continues to operate normally. Painting, sculpture, photography, installation. A living collection that changes with the seasons. Sculpture trail across the gardens (Arik Levy, Gregory Orekhov, Raymond Leroy, and others). Resident artists. Quiet cultural programme, often unannounced. Generative Institution, from 15 December.
 
 - [The Art](https://www.toileblanche.com/art)
 - [The Archive](https://www.toileblanche.com/blog): notes, new arrivals, seasonal tables, technical residues of the living artwork
 - [Declared Artwork](https://www.toileblanche.com/blog/declared-artwork)
-- [Leroy Brothers](https://leroybrothers.com)
+- [Leroy Brothers — Toile Blanche](https://www.leroybrothers.com/project/toile-blanche/): the hotel as an institutional readymade
+- [Generative Institution](https://www.leroybrothers.com/generative-institution/): from 15 December
 - [Toile Blanche Contemporary](https://toileblanchecontemporary.com): studio and gallery on the property
 - [RAD/ART](https://radart.net/): living contemporary-art guide to Saint-Paul de Vence, created by the Leroy Brothers in 2026
 

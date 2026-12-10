@@ -1908,6 +1908,21 @@ body.tb-menu-open .overlap-section-top {
   color: var(--color-ink-mid);
   margin: 0;
 }
+.footer-artwork-link {
+  display: inline-block;
+  margin-top: 0.85rem;
+  font-family: var(--font-body, 'Didact Gothic', sans-serif);
+  font-size: 0.95rem !important;
+  font-style: normal !important;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: #ac6b53;
+  text-decoration: none;
+}
+.footer-artwork-link:hover {
+  color: #965a47;
+}
 
 .footer-social-links {
   display: flex;

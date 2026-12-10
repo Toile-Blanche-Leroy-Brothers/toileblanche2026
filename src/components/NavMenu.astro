@@ -109,6 +109,14 @@ const cntReadersChoiceUrl =
         <a href={lp('/l-hiver')} class={`tb-menu-info-link${linkClass(lp('/l-hiver'))}`}>{t.nav.lHiver}</a>
         {showLesFetes && <a href={lp('/les-fetes')} class={`tb-menu-info-link${linkClass(lp('/les-fetes'))}`} data-les-fetes-promo>{t.nav.lesFetes}</a>}
         <a href={lp('/press')} class="tb-menu-info-link">{t.nav.press}</a>
+        <a
+          href={locale === 'fr'
+            ? 'https://www.leroybrothers.com/fr/?utm_source=toileblanche&utm_medium=menu'
+            : 'https://www.leroybrothers.com/?utm_source=toileblanche&utm_medium=menu'}
+          class="tb-menu-info-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Leroy Brothers ↗</a>
         <a href={lp('/faq')} class="tb-menu-info-link">{t.nav.faq}</a>
         <a href={lp('/blog')} class="tb-menu-info-link">{t.nav.archive}</a>
         <a
@@ -200,6 +208,14 @@ const cntReadersChoiceUrl =
       <a href={lp('/l-hiver')} class={`tb-menu-mobile-secondary-link${linkClass(lp('/l-hiver'))}`}>{t.nav.lHiver}</a>
       {showLesFetes && <a href={lp('/les-fetes')} class={`tb-menu-mobile-secondary-link${linkClass(lp('/les-fetes'))}`} data-les-fetes-promo>{t.nav.lesFetes}</a>}
       <a href={lp('/press')} class="tb-menu-mobile-secondary-link">{t.nav.press}</a>
+      <a
+        href={locale === 'fr'
+          ? 'https://www.leroybrothers.com/fr/?utm_source=toileblanche&utm_medium=menu'
+          : 'https://www.leroybrothers.com/?utm_source=toileblanche&utm_medium=menu'}
+        class="tb-menu-mobile-secondary-link"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Leroy Brothers ↗</a>
       <a href={lp('/faq')} class="tb-menu-mobile-secondary-link">{t.nav.faq}</a>
       <a href={lp('/blog')} class="tb-menu-mobile-secondary-link">{t.nav.archive}</a>
       <a
